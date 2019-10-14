@@ -20,10 +20,8 @@ Regressors
 
 - Movement parameters
 
-
-**Level1v5**
 ***
-
+**Level1v5**
 Units = time
 
 Conditions
@@ -39,20 +37,17 @@ Regressors
 - Movement parameters
 - Difficulty
 
-
+***
 **Level1v6**
 
 Units = time
 
 Conditions
-***
 
 - Stress 
 - Control
-***
 
 Regressors
-***
 
 - Movement parameters
 - Difficulty
