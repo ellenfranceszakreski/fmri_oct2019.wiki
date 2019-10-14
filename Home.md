@@ -5,6 +5,7 @@
 **Level1v4**
 
 Units = time
+
 Conditions
 ***
 
@@ -21,6 +22,7 @@ Regressors
 **Level1v5**
 
 Units = time
+
 Conditions
 ***
 
@@ -40,6 +42,7 @@ Regressors
 **Level1v6**
 
 Units = time
+
 Conditions
 ***
 
@@ -48,5 +51,7 @@ Conditions
 ***
 
 Regressors
+***
+
 - Movement parameters
 - Difficulty
